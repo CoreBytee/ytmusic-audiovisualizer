@@ -1,0 +1,13 @@
+{
+  "lockfileVersion": 1,
+  "workspaces": {
+    "": {
+      "dependencies": {
+        "wait-for-the-element": "^4.0.2",
+      },
+    },
+  },
+  "packages": {
+    "wait-for-the-element": ["wait-for-the-element@4.0.2", "", {}, "sha512-7GGXsUAxv5tLmhzc75/DyYntgRW+Jw3Yimo24G43yJFN/86q3muCXipdEsuVPflqqdgPous9FvjL58t1jjEI2A=="],
+  }
+}

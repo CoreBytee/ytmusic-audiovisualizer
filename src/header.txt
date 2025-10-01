@@ -1,0 +1,9 @@
+// ==UserScript==
+// @name        Audio Visualiser
+// @namespace   Violentmonkey Scripts
+// @match       https://music.youtube.com/*
+// @grant       none
+// @version     1.0
+// @author      CoreByte
+// @description 31-1-2025, 14:03:21
+// ==/UserScript==

@@ -1,0 +1,9 @@
+{
+  "scripts": {
+    "dev": "bun build --target=browser --sourcemap=inline --outfile ./.dist/visualiser.user.js --banner \"$(cat ./src/header.txt)\" --watch ./src/index.ts",
+    "build": "bun build --target=browser --sourcemap=inline --outfile ./.dist/visualiser.user.js --banner \"$(cat ./src/header.txt)\" ./src/index.ts"
+  },
+  "dependencies": {
+    "wait-for-the-element": "^4.0.2"
+  }
+}
